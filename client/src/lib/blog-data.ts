@@ -10,6 +10,15 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "what-is-good-prime-cost-percentage-for-restaurant",
+    title: "What Is a Good Prime Cost Percentage for a Restaurant?",
+    excerpt:
+      "What is a good prime cost percentage—60% planning targets, benchmark vs median, formula and mix, backward budget from overhead, variance fixes, and a weekly review checklist without blanket cuts.",
+    date: "2026-12-02",
+    category: "Operations",
+    readTime: "10 min",
+  },
+  {
     slug: "how-to-calculate-restaurant-prime-cost-step-by-step-guide",
     title: "How to Calculate Restaurant Prime Cost: A Step-by-Step Guide",
     excerpt:

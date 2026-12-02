@@ -22,6 +22,7 @@ keywords:
   - restaurant COGS calculation
   - prime cost percentage
 relatedSlugs:
+  - what-is-good-prime-cost-percentage-for-restaurant
   - what-is-prime-cost-restaurant-formula-examples-benchmarks
   - what-is-prime-cost-restaurant-business
   - restaurant-profit-margins-unit-economics
