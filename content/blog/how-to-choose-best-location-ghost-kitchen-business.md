@@ -22,6 +22,7 @@ keywords:
   - cloud kitchen location requirements
   - ghost kitchen business location
 relatedSlugs:
+  - ghost-kitchen-business-plan-evaluate-market-demand-before-investing
   - how-to-choose-restaurant-location-delivery-first-ghost-kitchens
   - how-to-start-a-ghost-kitchen-location-costs-equipment-planning
   - are-ghost-kitchens-profitable-costs-revenue-profit-margins

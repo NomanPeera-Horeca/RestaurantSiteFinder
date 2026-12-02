@@ -10,6 +10,15 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "ghost-kitchen-business-plan-evaluate-market-demand-before-investing",
+    title: "Ghost Kitchen Business Plan: How to Evaluate Market Demand Before Investing",
+    excerpt:
+      "Ghost kitchen business plan built on demand evidence—hypothesis, local vs national data, customer and delivery area, competitor audits, paid pilots, contribution math, site gates, and investment thresholds before capital.",
+    date: "2026-12-02",
+    category: "Guides",
+    readTime: "10 min",
+  },
+  {
     slug: "what-percentage-of-restaurants-fail-statistics-facts-industry-insights",
     title: "What Percentage of Restaurants Fail? Statistics, Facts, and Industry Insights",
     excerpt:

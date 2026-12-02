@@ -22,6 +22,7 @@ keywords:
   - ghost kitchen equipment
   - ghost kitchen requirements
 relatedSlugs:
+  - ghost-kitchen-business-plan-evaluate-market-demand-before-investing
   - are-ghost-kitchens-profitable-costs-revenue-profit-margins
   - what-is-a-ghost-kitchen-complete-guide-restaurant-owners
   - what-is-a-ghost-kitchen
