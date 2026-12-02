@@ -10,6 +10,15 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "food-cost-vs-labor-cost-vs-prime-cost-understanding-restaurant-expenses",
+    title: "Food Cost vs. Labor Cost vs. Prime Cost: Understanding Restaurant Expenses",
+    excerpt:
+      "Food vs labor vs prime cost explained—inventory food math, loaded labor, trade-off table, full expense checklist, monthly spreadsheet layout, and weekly reviews without blanket cuts.",
+    date: "2026-12-02",
+    category: "Operations",
+    readTime: "11 min",
+  },
+  {
     slug: "what-is-good-prime-cost-percentage-for-restaurant",
     title: "What Is a Good Prime Cost Percentage for a Restaurant?",
     excerpt:

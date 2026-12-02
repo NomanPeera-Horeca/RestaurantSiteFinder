@@ -22,6 +22,7 @@ keywords:
   - restaurant COGS calculation
   - loaded labor cost restaurant
 relatedSlugs:
+  - food-cost-vs-labor-cost-vs-prime-cost-understanding-restaurant-expenses
   - what-is-good-prime-cost-percentage-for-restaurant
   - how-to-calculate-restaurant-prime-cost-step-by-step-guide
   - what-is-prime-cost-restaurant-business
