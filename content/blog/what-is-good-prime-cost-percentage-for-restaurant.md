@@ -22,6 +22,7 @@ keywords:
   - restaurant prime cost target
   - ideal prime cost for restaurants
 relatedSlugs:
+  - 10-ways-reduce-restaurant-prime-costs-without-sacrificing-quality
   - food-cost-vs-labor-cost-vs-prime-cost-understanding-restaurant-expenses
   - how-to-calculate-restaurant-prime-cost-step-by-step-guide
   - what-is-prime-cost-restaurant-formula-examples-benchmarks

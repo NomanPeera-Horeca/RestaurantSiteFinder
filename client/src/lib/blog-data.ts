@@ -10,6 +10,15 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "10-ways-reduce-restaurant-prime-costs-without-sacrificing-quality",
+    title: "10 Ways to Reduce Restaurant Prime Costs Without Sacrificing Quality",
+    excerpt:
+      "Ten ways to lower restaurant prime cost—weekly reviews, inventory ordering, recipes, waste audits, menu simplification, supplier trials, demand-based labor, training, pricing, and workflow fixes—with quality checks.",
+    date: "2026-12-02",
+    category: "Operations",
+    readTime: "10 min",
+  },
+  {
     slug: "food-cost-vs-labor-cost-vs-prime-cost-understanding-restaurant-expenses",
     title: "Food Cost vs. Labor Cost vs. Prime Cost: Understanding Restaurant Expenses",
     excerpt:
