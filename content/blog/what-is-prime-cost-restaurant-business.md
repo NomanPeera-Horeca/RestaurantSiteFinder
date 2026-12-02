@@ -22,6 +22,7 @@ keywords:
   - food cost management prime cost
   - restaurant labor and COGS
 relatedSlugs:
+  - how-to-calculate-restaurant-prime-cost-step-by-step-guide
   - what-is-prime-cost-restaurant-formula-examples-benchmarks
   - restaurant-profit-margins-unit-economics
   - maximizing-efficiency-restaurant-analytics-software

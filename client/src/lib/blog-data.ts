@@ -10,6 +10,15 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "how-to-calculate-restaurant-prime-cost-step-by-step-guide",
+    title: "How to Calculate Restaurant Prime Cost: A Step-by-Step Guide",
+    excerpt:
+      "Calculate restaurant prime cost in five steps—net sales, inventory COGS, loaded labor, percentage, and remaining sales—with worksheets, variance checks, fixes, and a weekly review agenda.",
+    date: "2026-12-02",
+    category: "Operations",
+    readTime: "11 min",
+  },
+  {
     slug: "ghost-kitchen-business-plan-evaluate-market-demand-before-investing",
     title: "Ghost Kitchen Business Plan: How to Evaluate Market Demand Before Investing",
     excerpt:
