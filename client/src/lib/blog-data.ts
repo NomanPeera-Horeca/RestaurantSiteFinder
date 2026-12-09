@@ -10,6 +10,15 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "restaurant-startup-mistakes-12-things-avoid-before-opening",
+    title: "Restaurant Startup Mistakes: 12 Things to Avoid Before Opening",
+    excerpt:
+      "12 restaurant startup mistakes to avoid—underfunding, break-even illusion, concept without demand, location and lease traps, unproven menu, pricing without waste plan, hiring gaps, tech workflow, marketing timing, and soft-open discipline.",
+    date: "2026-12-09",
+    category: "Guides",
+    readTime: "10 min",
+  },
+  {
     slug: "does-restaurant-location-determine-business-success-or-failure",
     title: "Does Restaurant Location Determine Business Success or Failure?",
     excerpt:

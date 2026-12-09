@@ -22,6 +22,7 @@ keywords:
   - restaurant startup planning
   - new restaurant opening steps
 relatedSlugs:
+  - restaurant-startup-mistakes-12-things-avoid-before-opening
   - how-to-avoid-restaurant-failure-guide-first-time-owners
   - opening-a-restaurant-checklist
   - how-to-start-restaurant-business-idea-to-grand-opening
