@@ -10,6 +10,15 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "how-to-avoid-restaurant-failure-guide-first-time-owners",
+    title: "How to Avoid Restaurant Failure: A Guide for First-Time Restaurant Owners",
+    excerpt:
+      "How to avoid restaurant failure for first-time owners—concept tests, location comparison, cash and break-even reserves, profitable menus, delegation framework, compliance, marketing for repeats, and weekly dashboard.",
+    date: "2026-12-09",
+    category: "Guides",
+    readTime: "10 min",
+  },
+  {
     slug: "why-do-restaurants-fail-15-common-reasons-behind-closures",
     title: "Why Do Restaurants Fail? 15 Common Reasons Behind Restaurant Closures",
     excerpt:
