@@ -22,6 +22,7 @@ keywords:
   - restaurant site selection profitability
   - restaurant location market research
 relatedSlugs:
+  - how-restaurant-location-affects-labor-food-costs-profitability
   - how-to-choose-a-restaurant-location
   - restaurant-profit-margins-unit-economics
   - go-no-go-restaurant-location-decision

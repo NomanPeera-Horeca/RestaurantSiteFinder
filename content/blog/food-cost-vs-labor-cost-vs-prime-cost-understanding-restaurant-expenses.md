@@ -22,6 +22,7 @@ keywords:
   - restaurant labor cost percentage
   - understanding restaurant costs
 relatedSlugs:
+  - how-restaurant-location-affects-labor-food-costs-profitability
   - 10-ways-reduce-restaurant-prime-costs-without-sacrificing-quality
   - what-is-good-prime-cost-percentage-for-restaurant
   - how-to-calculate-restaurant-prime-cost-step-by-step-guide

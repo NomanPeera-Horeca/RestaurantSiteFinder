@@ -22,6 +22,7 @@ keywords:
   - restaurant feasibility study guide
   - restaurant business analysis location
 relatedSlugs:
+  - how-restaurant-location-affects-labor-food-costs-profitability
   - restaurant-market-analysis-guide
   - go-no-go-restaurant-location-decision
   - restaurant-market-analysis-evaluate-new-market

@@ -10,6 +10,15 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "how-restaurant-location-affects-labor-food-costs-profitability",
+    title: "How Restaurant Location Affects Labor Costs, Food Costs, and Profitability",
+    excerpt:
+      "How restaurant location affects labor, food, and profit—local wages and hiring, supplier logistics, foot traffic by daypart, positioning, urban vs suburban economics, site analysis sequence, and stress-tested forecasts.",
+    date: "2026-12-09",
+    category: "Site Selection",
+    readTime: "10 min",
+  },
+  {
     slug: "10-ways-reduce-restaurant-prime-costs-without-sacrificing-quality",
     title: "10 Ways to Reduce Restaurant Prime Costs Without Sacrificing Quality",
     excerpt:
