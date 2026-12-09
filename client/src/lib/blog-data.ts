@@ -10,6 +10,15 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "why-do-restaurants-fail-15-common-reasons-behind-closures",
+    title: "Why Do Restaurants Fail? 15 Common Reasons Behind Restaurant Closures",
+    excerpt:
+      "Why restaurants fail—15 closure reasons from undercapitalization and cash confusion to bad sites, prime cost drift, ops chaos, and premature expansion, plus triage framework and weekly review table.",
+    date: "2026-12-09",
+    category: "Guides",
+    readTime: "10 min",
+  },
+  {
     slug: "how-restaurant-location-affects-labor-food-costs-profitability",
     title: "How Restaurant Location Affects Labor Costs, Food Costs, and Profitability",
     excerpt:
