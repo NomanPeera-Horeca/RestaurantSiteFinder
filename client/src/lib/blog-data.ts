@@ -10,6 +10,15 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "does-restaurant-location-determine-business-success-or-failure",
+    title: "Does Restaurant Location Determine Business Success or Failure?",
+    excerpt:
+      "Does location determine restaurant success or failure—how much it matters, occasion fit, traffic observations, quiet vs busy corners, financial site analysis, zoning, competition, digital discovery, and finalist comparison.",
+    date: "2026-12-09",
+    category: "Site Selection",
+    readTime: "10 min",
+  },
+  {
     slug: "how-to-avoid-restaurant-failure-guide-first-time-owners",
     title: "How to Avoid Restaurant Failure: A Guide for First-Time Restaurant Owners",
     excerpt:

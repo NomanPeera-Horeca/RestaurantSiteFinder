@@ -22,6 +22,7 @@ keywords:
   - restaurant site selection
   - location strategy restaurant
 relatedSlugs:
+  - does-restaurant-location-determine-business-success-or-failure
   - choosing-site-drives-success-restaurant-business
   - how-to-choose-best-location-restaurant
   - how-to-find-perfect-restaurant-location

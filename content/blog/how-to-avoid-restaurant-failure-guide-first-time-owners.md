@@ -22,6 +22,7 @@ keywords:
   - restaurant survival guide
   - first time restaurant owner tips
 relatedSlugs:
+  - does-restaurant-location-determine-business-success-or-failure
   - why-do-restaurants-fail-15-common-reasons-behind-closures
   - what-percentage-of-restaurants-fail-statistics-facts-industry-insights
   - ai-help-restaurant-owners-reduce-business-risk-before-opening

@@ -21,6 +21,7 @@ keywords:
   - site scoring matrix
   - location decision
 relatedSlugs:
+  - does-restaurant-location-determine-business-success-or-failure
   - restaurant-site-selection-checklist
   - choosing-perfect-spot-restaurants
   - restaurant-location-strategies-maximum-profit
