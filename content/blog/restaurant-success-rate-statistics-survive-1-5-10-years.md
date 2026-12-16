@@ -22,6 +22,7 @@ keywords:
   - restaurant success rate first year
   - restaurant survival vs profitability
 relatedSlugs:
+  - restaurant-failure-rates-by-year-first-year-and-long-term-risks
   - restaurant-failure-rate-statistics-what-data-reveals-industry
   - what-percentage-of-restaurants-fail-statistics-facts-industry-insights
   - why-do-restaurants-fail-15-common-reasons-behind-closures

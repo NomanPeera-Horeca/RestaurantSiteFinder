@@ -22,6 +22,7 @@ keywords:
   - BLS restaurant survival
   - debunk 90 percent restaurant failure
 relatedSlugs:
+  - restaurant-failure-rates-by-year-first-year-and-long-term-risks
   - restaurant-success-rate-statistics-survive-1-5-10-years
   - why-do-restaurants-fail-15-common-reasons-behind-closures
   - what-percentage-of-restaurants-fail-statistics-facts-industry-insights

@@ -10,6 +10,15 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "restaurant-failure-rates-by-year-first-year-and-long-term-risks",
+    title: "Restaurant Failure Rates by Year: Understanding First-Year and Long-Term Risks",
+    excerpt:
+      "Restaurant failure rates by year—BLS cohort survival from year 1 through year 10, first-year versus cumulative risk, why Parsa, BLS, and commercial estimates disagree, and how to use the numbers in a plan.",
+    date: "2026-12-16",
+    category: "Guides",
+    readTime: "12 min",
+  },
+  {
     slug: "restaurant-success-rate-statistics-survive-1-5-10-years",
     title: "Restaurant Success Rate Statistics: How Many Restaurants Survive 1, 5, and 10 Years?",
     excerpt:
