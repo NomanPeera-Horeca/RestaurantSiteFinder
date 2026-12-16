@@ -10,6 +10,15 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "why-some-restaurants-succeed-while-others-fail-data-driven-insights",
+    title: "Why Do Some Restaurants Succeed While Others Fail? Data-Driven Insights",
+    excerpt:
+      "Why some restaurants succeed while others fail—survival, profit, and loyalty as separate tests, five factors you can check, a weekly dashboard, and a four-week improvement cycle.",
+    date: "2026-12-16",
+    category: "Guides",
+    readTime: "10 min",
+  },
+  {
     slug: "restaurant-failure-rates-by-year-first-year-and-long-term-risks",
     title: "Restaurant Failure Rates by Year: Understanding First-Year and Long-Term Risks",
     excerpt:

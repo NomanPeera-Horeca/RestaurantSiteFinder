@@ -22,6 +22,7 @@ keywords:
   - long term restaurant failure risk
   - restaurant closure statistics by year
 relatedSlugs:
+  - why-some-restaurants-succeed-while-others-fail-data-driven-insights
   - restaurant-success-rate-statistics-survive-1-5-10-years
   - restaurant-failure-rate-statistics-what-data-reveals-industry
   - what-percentage-of-restaurants-fail-statistics-facts-industry-insights

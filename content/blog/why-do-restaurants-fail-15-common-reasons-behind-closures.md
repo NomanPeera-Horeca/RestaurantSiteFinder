@@ -22,6 +22,7 @@ keywords:
   - why restaurants close
   - restaurant failure reasons
 relatedSlugs:
+  - why-some-restaurants-succeed-while-others-fail-data-driven-insights
   - how-to-avoid-restaurant-failure-guide-first-time-owners
   - what-percentage-of-restaurants-fail-statistics-facts-industry-insights
   - restaurant-failure-rate-statistics-what-data-reveals-industry
