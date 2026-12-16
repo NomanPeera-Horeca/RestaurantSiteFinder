@@ -22,6 +22,7 @@ keywords:
   - restaurant success rate
   - restaurant location failure
 relatedSlugs:
+  - restaurant-failure-statistics-by-type-fast-food-fine-dining-cafes
   - restaurant-success-rate-statistics-survive-1-5-10-years
   - why-do-restaurants-fail-15-common-reasons-behind-closures
   - what-percentage-of-restaurants-fail-statistics-facts-industry-insights

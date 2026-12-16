@@ -10,6 +10,15 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "restaurant-failure-statistics-by-type-fast-food-fine-dining-cafes",
+    title: "Restaurant Failure Statistics by Type: Fast Food, Fine Dining, Cafes, and More",
+    excerpt:
+      "Restaurant failure statistics by type—Datassential 2025 first-year rates for fine dining, fast food, casual, midscale, and fast casual, why cafes are missing, and the operating tests each format still needs.",
+    date: "2026-12-16",
+    category: "Guides",
+    readTime: "11 min",
+  },
+  {
     slug: "why-some-restaurants-succeed-while-others-fail-data-driven-insights",
     title: "Why Do Some Restaurants Succeed While Others Fail? Data-Driven Insights",
     excerpt:

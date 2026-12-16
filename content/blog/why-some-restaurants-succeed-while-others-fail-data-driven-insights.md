@@ -22,6 +22,7 @@ keywords:
   - restaurant customer retention
   - restaurant weekly metrics
 relatedSlugs:
+  - restaurant-failure-statistics-by-type-fast-food-fine-dining-cafes
   - why-do-restaurants-fail-15-common-reasons-behind-closures
   - restaurant-failure-rates-by-year-first-year-and-long-term-risks
   - restaurant-success-rate-statistics-survive-1-5-10-years
