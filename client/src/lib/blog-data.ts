@@ -10,6 +10,15 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "restaurant-success-rate-statistics-survive-1-5-10-years",
+    title: "Restaurant Success Rate Statistics: How Many Restaurants Survive 1, 5, and 10 Years?",
+    excerpt:
+      "Restaurant success rate statistics for 1, 5, and 10 years—BLS cohort survival, why the 90% first-year myth fails, why sources disagree, and how to separate survival from profitability before you open.",
+    date: "2026-12-16",
+    category: "Guides",
+    readTime: "11 min",
+  },
+  {
     slug: "how-to-evaluate-restaurant-location-before-investing-your-money",
     title: "How to Evaluate a Restaurant Location Before Investing Your Money",
     excerpt:

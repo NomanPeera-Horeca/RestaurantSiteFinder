@@ -22,6 +22,7 @@ keywords:
   - restaurant survival statistics
   - restaurant failure rate 2026
 relatedSlugs:
+  - restaurant-success-rate-statistics-survive-1-5-10-years
   - why-do-restaurants-fail-15-common-reasons-behind-closures
   - restaurant-failure-rate-statistics-what-data-reveals-industry
   - restaurant-failure-rate
