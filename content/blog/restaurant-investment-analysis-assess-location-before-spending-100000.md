@@ -22,6 +22,7 @@ keywords:
   - restaurant profitability analysis site
   - break-even restaurant location
 relatedSlugs:
+  - how-to-evaluate-restaurant-location-before-investing-your-money
   - restaurant-market-feasibility-study-evaluate-location-before-investing
   - how-to-know-restaurant-location-will-be-profitable
   - go-no-go-restaurant-location-decision

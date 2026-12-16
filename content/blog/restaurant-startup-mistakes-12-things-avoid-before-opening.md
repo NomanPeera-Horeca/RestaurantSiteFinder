@@ -22,6 +22,7 @@ keywords:
   - restaurant opening pitfalls
   - common restaurant startup errors
 relatedSlugs:
+  - how-to-evaluate-restaurant-location-before-investing-your-money
   - how-to-avoid-restaurant-failure-guide-first-time-owners
   - why-do-restaurants-fail-15-common-reasons-behind-closures
   - restaurant-startup-checklist-first-time-entrepreneurs

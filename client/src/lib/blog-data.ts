@@ -10,6 +10,15 @@ export interface BlogArticle {
 
 export const blogArticles: BlogArticle[] = [
   {
+    slug: "how-to-evaluate-restaurant-location-before-investing-your-money",
+    title: "How to Evaluate a Restaurant Location Before Investing Your Money",
+    excerpt:
+      "How to evaluate a restaurant location before investing—demand hypotheses, written criteria, competitor evidence, access tests, sales and break-even models, building inspections, lease negotiation, and a proceed-or-reject decision sheet.",
+    date: "2026-12-16",
+    category: "Site Selection",
+    readTime: "10 min",
+  },
+  {
     slug: "restaurant-startup-mistakes-12-things-avoid-before-opening",
     title: "Restaurant Startup Mistakes: 12 Things to Avoid Before Opening",
     excerpt:
